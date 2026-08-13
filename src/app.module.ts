@@ -15,6 +15,8 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { MongooseModule } from '@nestjs/mongoose';
 import { AuditLogsModule } from './modules/audit-logs/audit-logs.module';
 import { RequestIdMiddleware } from './common/middleware/request-id.middleware';
+import { AppointmentsModule } from './modules/appointments/appointments.module';
+import { MedicalProgramsModule } from './modules/medical-programs/medical-programs.module';
 
 @Module({
   imports: [
@@ -51,6 +53,8 @@ import { RequestIdMiddleware } from './common/middleware/request-id.middleware';
     AuditLogsModule,
     UserModule,
     AuthModule,
+    AppointmentsModule,
+    MedicalProgramsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
